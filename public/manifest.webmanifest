@@ -1,0 +1,24 @@
+{
+  "name": "Lamlable — In Tem Mác & Nhãn Dán Chuyên Nghiệp",
+  "short_name": "Lamlable",
+  "description": "Xưởng thiết kế và in tem nhãn, tem mác, decal nhựa PVC chống nước, tem bảo hành, tem QR Code, nhãn mác quần áo theo yêu cầu toàn quốc.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#ffffff",
+  "theme_color": "#0f2942",
+  "icons": [
+    {
+      "src": "/favicon-48x48.png",
+      "sizes": "48x48",
+      "type": "image/png"
+    },
+    {
+      "src": "/favicon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

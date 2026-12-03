@@ -1,0 +1,81 @@
+@import url('https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html, body {
+    overflow-x: clip;
+  }
+
+  @media (max-width: 640px) {
+    input, textarea, select {
+      font-size: 16px !important;
+    }
+  }
+  :root {
+    /* Lamlable Professional Industrial Print Palette: Navy, Warm Gold, Crisp Slate */
+    --background: 210 25% 98%;
+    --foreground: 210 62% 16%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 210 62% 16%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 210 62% 16%;
+
+    /* Brand Navy #0F2942 */
+    --primary: 210 63% 16%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 210 25% 93%;
+    --secondary-foreground: 210 63% 16%;
+
+    --muted: 210 20% 94%;
+    --muted-foreground: 215 16% 42%;
+
+    /* Brand Warm Gold #C59B4F */
+    --accent: 39 50% 54%;
+    --accent-foreground: 210 63% 14%;
+
+    --destructive: 0 78% 50%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 214 20% 88%;
+    --input: 214 20% 86%;
+    --ring: 210 63% 24%;
+
+    --radius: 0.75rem;
+
+    --sidebar-background: 210 63% 14%;
+    --sidebar-foreground: 210 25% 94%;
+    --sidebar-primary: 39 50% 54%;
+    --sidebar-primary-foreground: 210 63% 14%;
+    --sidebar-accent: 210 55% 22%;
+    --sidebar-accent-foreground: 0 0% 100%;
+    --sidebar-border: 210 45% 24%;
+    --sidebar-ring: 39 50% 54%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans;
+    font-family: 'Be Vietnam Pro', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  }
+}
+
+/* Mobile-first safe utilities */
+.safe-bottom-bar {
+  padding-bottom: max(0.75rem, env(safe-area-inset-bottom));
+}
